@@ -6,6 +6,8 @@ My app helps a college student on a tight budget decide which Steam game to buy 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ishaanprasad1/dorm-room-deals/blob/main/dorm_room_deals_RECENT.ipynb)
 
+https://dorm-room-deals-qjgzmszsxsggtkvqzewmzt.streamlit.app/
+
 ## Problem
 
 College students who play PC games usually have a small budget and a basic laptop that might run Windows, Mac, or Linux. Deciding which Steam game to buy this week is hard because the store has thousands of games, so a student has to check each game's reviews, price, and system support by hand, then visit other sites to see if it's on sale. Good lesser-known games also get buried under the big hits, so students often miss great games that would have been worth their money.
@@ -92,7 +94,7 @@ The best hidden gems include Touhou Mystia's Izakaya ($5.99) and Baba Is You ($1
 
 - **I used AI tools:** Yes
 - **Tools:** Claude
-- **What I asked:** to turn my proposal and plan into working notebook code, text cells, and a README, and to explain in simple words what each part of the code does so I could follow it and be able to explain it later
+- **What I asked:** to turn my proposal and plan into working notebook code, text cells, and a README, and to explain in simple words what each part of the code does so I could follow it and be able to explain it later. ; I also asked it to write the Streamlit web app (app.py) for the live version
 - **What I added, changed, or fixed in the AI's output:** chose Menu 2 and narrowed the user to a college student on a tight budget so my project would stand out; kept the three sub-questions from my proposal; ran the code in Colab, checked the CheapShark prices, and made sure the README matched my real output.
 - **What I designed and wrote entirely myself:** the GitHub repository and every commit, organizing and cleaning up the files, and checking the final notebook and README against the rubric
 - **I understand every line of code I am submitting:** Yes
