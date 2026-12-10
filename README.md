@@ -94,7 +94,7 @@ The best hidden gems include Touhou Mystia's Izakaya ($5.99) and Baba Is You ($1
 
 - **I used AI tools:** Yes
 - **Tools:** Claude
-- **What I asked:** to turn my proposal and plan into working notebook code, text cells, and a README, and to explain in simple words what each part of the code does so I could follow it and be able to explain it later. ; I also asked it to write the Streamlit web app (app.py) for the live version
+- **What I asked:** to turn my proposal and plan into working notebook code, text cells, and a README, and to explain in simple words what each part of the code does so I could follow it and be able to explain it later; I also asked it to write the Streamlit web app (app.py) for the live version
 - **What I added, changed, or fixed in the AI's output:** chose Menu 2 and narrowed the user to a college student on a tight budget so my project would stand out; kept the three sub-questions from my proposal; ran the code in Colab, checked the CheapShark prices, and made sure the README matched my real output.
 - **What I designed and wrote entirely myself:** the GitHub repository and every commit, organizing and cleaning up the files, and checking the final notebook and README against the rubric
 - **I understand every line of code I am submitting:** Yes
